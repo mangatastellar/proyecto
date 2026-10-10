@@ -312,7 +312,7 @@
         <h2>Cocacola 500mL</h2>
         <div class="precio">$5,000</div>
         <div class="viejo">$6,850</div>
-        <button class="btn-carrito" onclick="event.stopPropagation();">
+        <button class="btn-carrito" onclick="agregarAlCarrito('coca cola',5000)" onclick="event.stopPropagation();">
             <i class="fa-solid fa-cart-shopping"></i> Agregar
         </button>
     </div>
@@ -326,7 +326,7 @@
         <h2>Pepsi 1,5L</h2>
         <div class="precio">$7,000</div>
         <div class="viejo">$8,500</div>
-        <button class="btn-carrito" onclick="event.stopPropagation();">
+        <button class="btn-carrito" onclick="agregarAlCarrito('pepsi',7000)" onclick="event.stopPropagation();">
             <i class="fa-solid fa-cart-shopping"></i> Agregar
         </button>
     </div>
@@ -340,7 +340,7 @@
         <h2>Sprite 1,5L</h2>
         <div class="precio">$6,000</div>
         <div class="viejo">$7,900</div>
-        <button class="btn-carrito" onclick="event.stopPropagation();">
+        <button class="btn-carrito" onclick="agregarAlCarrito('sprite',6000)" onclick="event.stopPropagation();">
             <i class="fa-solid fa-cart-shopping"></i> Agregar
         </button>
     </div>
@@ -495,6 +495,7 @@
     <script src="../scripts/metododepago.js"></script>
     <script src="../scripts/metododeentrega.js"></script>
     <script src="../scripts/categorias.js"></script>
+    <script src="../scripts/carrito.js"></script>
 </body>
 
 </html>

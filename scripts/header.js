@@ -1,8 +1,7 @@
-// Esperamos a que la página cargue completa antes de tocar el DOM
+
 document.addEventListener("DOMContentLoaded", function () {
   const header = document.querySelector("header");
 
-  // 1. INYECTAMOS EL ENCABEZADO
   if (header) {
     header.innerHTML = `
       <div class="top">
@@ -10,7 +9,6 @@ document.addEventListener("DOMContentLoaded", function () {
           ☰
         </div>
 
-        <!-- LOGO COMO BOTÓN AL INICIO -->
         <div class="logo">
           <a href="index.html">
             <img src="../imagenes_en_general/imagenes_del_menu/logo.jpeg" alt="Logo Supermercado">
@@ -49,7 +47,6 @@ document.addEventListener("DOMContentLoaded", function () {
     `;
   }
 
-  // 2. LÓGICA DEL MENÚ LATERAL (Capturamos los elementos DESPUÉS de inyectar el header)
   const botonMenu = document.getElementById("botonMenu");
   const menuLateral = document.getElementById("menuLateral");
   const btnCerrar = document.getElementById("btnCerrar");
@@ -66,7 +63,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // 3. LÓGICA DE CATEGORÍAS ACTIVAS
   const categorias = document.querySelectorAll(".categorias a");
   categorias.forEach(function (categoria) {
     categoria.addEventListener("click", function () {
@@ -78,7 +74,6 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 
-// 4. FUNCIONES GLOBALES (van fuera del DOMContentLoaded para que funcionen con los onclick del HTML)
 function buscarProducto() {
   let busqueda = document
     .getElementById("buscar")
@@ -103,7 +98,7 @@ function ingresar() {
 }
 
 function abrirCarrito() {
-  alert("Tu carrito está vacío");
+  window.location.href ="carrito.html";
 }
 
 function verProducto(nombre) {

@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     let indiceActual = 0;
     let intervalo;
 
-    // 1. Crear los círculos indicadores automáticamente
+
     slides.forEach((_, index) => {
         const indicador = document.createElement('button');
         if (index === 0) indicador.classList.add('activo');
@@ -26,7 +26,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const indicadores = Array.from(contenedorIndicadores.children);
 
-    // 2. Mover el carrusel
     function irASlide(index) {
         indiceActual = index;
         pista.style.transform = `translateX(-${index * 100}%)`;
@@ -50,7 +49,6 @@ document.addEventListener("DOMContentLoaded", () => {
         irASlide(indiceActual);
     }
 
-    // Eventos de botones
     if (btnNext) {
         btnNext.addEventListener('click', () => {
             siguienteSlide();
@@ -65,7 +63,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // 3. Automatización (Cambia cada 4 segundos)
     function iniciarIntervalo() {
         intervalo = setInterval(siguienteSlide, 4000);
     }
@@ -75,7 +72,6 @@ document.addEventListener("DOMContentLoaded", () => {
         iniciarIntervalo();
     }
 
-    // Pausar con el mouse encima
     if (contenedorCarrusel) {
         contenedorCarrusel.addEventListener('mouseenter', () => clearInterval(intervalo));
         contenedorCarrusel.addEventListener('mouseleave', () => iniciarIntervalo());
