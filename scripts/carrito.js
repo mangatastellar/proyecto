@@ -1,6 +1,6 @@
 let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
 
-// Rutas de las imágenes de los productos
+
 const imagenesProductos = {
     "galletitas 9deoro": "../imagenes_en_general/imagenes-almacen/9deoro.webp",
     "arroz": "../imagenes_en_general/imagenes-almacen/arroz.jpg",
@@ -27,7 +27,11 @@ const imagenesProductos = {
     "paty": "../imagenes_en_general/imagenes-congelados/paty2.jpg",
     "paty express": "../imagenes_en_general/imagenes-congelados/paty.webp",
     "pulpo": "../imagenes_en_general/imagenes-congelados/pulpo.jpg",
-    "queso crema": "../imagenes_en_general/imagenes-congelados/quesocrema.jpg"
+    "queso crema": "../imagenes_en_general/imagenes-congelados/quesocrema.jpg",
+    "jabon ariel": "../imagenes_en_general/imagenes-congelados/jabon ariel 3l.jpg",
+    "jabon ariel para diluir": "../imagenes_en_general/imagenes-congelados/jabon concentrado para diluir ariel 500ml.jpg"
+
+        
 };
 
 function formatoPrecio(precio) {
